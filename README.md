@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal card. neofetch: Sandesh Kadam, AI-Augmented Engineer and SDET, 10+ years in game QA, Bangalore. Then ./beliefs --loud prints: AI AMPLIFIES. IT DOESN'T REPLACE. NEVER STOP LEVELING UP."/>
+  <img src="assets/terminal.svg" width="100%" alt="Terminal card. neofetch: Sandesh Kadam, AI-Augmented Engineer and SDET, 10+ years in game QA, Pune. Then ./beliefs --loud prints: AI AMPLIFIES. IT DOESN'T REPLACE. NEVER STOP LEVELING UP."/>
 </div>
 
 <br/>
